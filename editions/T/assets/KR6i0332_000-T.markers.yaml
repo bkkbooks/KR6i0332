@@ -1,0 +1,715 @@
+canonical_identifier: bkk:krp/KR6i0332/T/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: page-break, offset: 0, content: '', id: KR6i0332_T_000-0343a, 'n': 0343a, ed: T, source_xml_id: T39.1789.0343a}
+  - {type: line-break, offset: 0, content: '', id: KR6i0332_T_000-0343a01, ed: T, 'n': 0343a01}
+  - {type: line-break, offset: 0, content: '', id: KR6i0332_T_000-0343a02, ed: T, 'n': 0343a02}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6i0332_T_000-bkkpn1}
+  - {type: punctuation, offset: 0, content: o, id: KR6i0332_T_000-bkkpn2}
+  - {type: punctuation, offset: 0, content: ., id: KR6i0332_T_000-bkkpn3}
+  - {type: punctuation, offset: 0, content: '1', id: KR6i0332_T_000-bkkpn4}
+  - {type: punctuation, offset: 0, content: '7', id: KR6i0332_T_000-bkkpn5}
+  - {type: punctuation, offset: 0, content: '8', id: KR6i0332_T_000-bkkpn6}
+  - {type: punctuation, offset: 0, content: '9', id: KR6i0332_T_000-bkkpn7}
+  - {type: punctuation, offset: 0, content: '[', id: KR6i0332_T_000-bkkpn8}
+  - {type: punctuation, offset: 0, content: c, id: KR6i0332_T_000-bkkpn9}
+  - {type: punctuation, offset: 0, content: f, id: KR6i0332_T_000-bkkpn10}
+  - {type: punctuation, offset: 0, content: ., id: KR6i0332_T_000-bkkpn11}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6i0332_T_000-bkkpn12}
+  - {type: punctuation, offset: 0, content: o, id: KR6i0332_T_000-bkkpn13}
+  - {type: punctuation, offset: 0, content: ., id: KR6i0332_T_000-bkkpn14}
+  - {type: punctuation, offset: 0, content: '6', id: KR6i0332_T_000-bkkpn15}
+  - {type: punctuation, offset: 0, content: '7', id: KR6i0332_T_000-bkkpn16}
+  - {type: punctuation, offset: 0, content: '0', id: KR6i0332_T_000-bkkpn17}
+  - {type: punctuation, offset: 0, content: ']', id: KR6i0332_T_000-bkkpn18}
+  - {type: line-break, offset: 0, content: '', id: KR6i0332_T_000-0343a03, ed: T, 'n': 0343a03}
+  - {type: line-break, offset: 0, content: '', id: KR6i0332_T_000-0343a04, ed: T, 'n': 0343a04}
+  - {type: variant, offset: 0, length: 84, content: '欽錄
+
+      洪武十一年七月初十日，天界善世禪寺住持宗泐、演福教寺住持如玘【CB】，󰃗【大】玘󰃗，持奉新註《楞伽經》，同考功監令李永等官，於　西華樓進呈御覽。當日欽奉聖旨：這經好生註得停當，可即刊板印行，教天下眾僧每講習。欽此。', 甲: ''}
+  - {type: variant, offset: 0, length: 1, content: 宋, 甲: 宋三藏法師天竺沙門}
+  - {type: variant, offset: 0, length: 37, content: '宋求那跋多羅奉　詔譯
+
+      大明天界善世禪寺住持臣僧宗泐
+
+      演福講寺住持臣僧如玘【CB】，󰃗【大】玘󰃗奉　詔同註', 甲: ''}
+  - {type: line-break, offset: 2, content: '', id: KR6i0332_T_000-0343a05, ed: T, 'n': 0343a05}
+  - {type: xml-element, offset: 2, content: '', id: pT39p0343a0501, name: p, role: open, attrs: {'xml:id': pT39p0343a0501, style: 'margin-left:2em'}}
+  - {type: variant, offset: 6, length: 2, content: 奉　詔, 甲: ''}
+  - {type: punctuation, offset: 12, content: ，, id: KR6i0332_T_000-bkkpn19}
+  - {type: line-break, offset: 18, content: '', id: KR6i0332_T_000-0343a06, ed: T, 'n': 0343a06}
+  - {type: xml-element, offset: 20, content: '', id: KR6i0332_T_000-bkkxmlele1, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 22, content: '', id: KR6i0332_T_000-bkkxmlele2, name: note, role: close, attrs: {place: inline}}
+  - {type: punctuation, offset: 22, content: 、, id: KR6i0332_T_000-bkkpn20}
+  - {type: variant, offset: 25, length: 2, content: 講寺, 甲: 天台教寺}
+  - {type: variant, offset: 27, length: 1, content: 住, 甲: 前住}
+  - {type: xml-element, offset: 28, content: '', id: KR6i0332_T_000-bkkxmlele3, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 29, length: 1, content: 玘, 大: 󰃗}
+  - {type: xml-element, offset: 30, content: '', id: KR6i0332_T_000-bkkxmlele4, name: note, role: close, attrs: {place: inline}}
+  - {type: punctuation, offset: 30, content: ，, id: KR6i0332_T_000-bkkpn21}
+  - {type: variant, offset: 32, length: 1, content: 玘, 大: 󰃗}
+  - {type: variant, offset: 32, length: 1, content: 玘, 大: 󰃗}
+  - {type: variant, offset: 32, length: 1, content: 玘, 大: 󰃗}
+  - {type: variant, offset: 32, length: 1, content: 玘, 大: 󰃗}
+  - {type: variant, offset: 32, length: 1, content: 玘, 大: 󰃗}
+  - {type: variant, offset: 32, length: 1, content: 玘, 大: 󰃗}
+  - {type: variant, offset: 32, length: 1, content: 玘, 大: 󰃗}
+  - {type: variant, offset: 32, length: 1, content: 玘, 大: 󰃗}
+  - {type: line-break, offset: 34, content: '', id: KR6i0332_T_000-0343a07, ed: T, 'n': 0343a07}
+  - {type: punctuation, offset: 34, content: 《, id: KR6i0332_T_000-bkkpn22}
+  - {type: punctuation, offset: 37, content: 》, id: KR6i0332_T_000-bkkpn23}
+  - {type: punctuation, offset: 37, content: ，, id: KR6i0332_T_000-bkkpn24}
+  - {type: punctuation, offset: 46, content: ，, id: KR6i0332_T_000-bkkpn25}
+  - {type: line-break, offset: 47, content: '', id: KR6i0332_T_000-0343a08, ed: T, 'n': 0343a08}
+  - {type: indent, offset: 47, content: 　, id: KR6i0332_T_000-bkkind1}
+  - {type: line-break, offset: 52, content: '', id: KR6i0332_T_000-0343a09, ed: T, 'n': 0343a09}
+  - {type: punctuation, offset: 54, content: 。, id: KR6i0332_T_000-bkkpn26}
+  - {type: line-break, offset: 58, content: '', id: KR6i0332_T_000-0343a10, ed: T, 'n': 0343a10}
+  - {type: punctuation, offset: 60, content: ：, id: KR6i0332_T_000-bkkpn27}
+  - {type: punctuation, offset: 68, content: ，, id: KR6i0332_T_000-bkkpn28}
+  - {type: punctuation, offset: 74, content: ，, id: KR6i0332_T_000-bkkpn29}
+  - {type: line-break, offset: 75, content: '', id: KR6i0332_T_000-0343a11, ed: T, 'n': 0343a11}
+  - {type: punctuation, offset: 82, content: 。, id: KR6i0332_T_000-bkkpn30}
+  - {type: punctuation, offset: 84, content: 。, id: KR6i0332_T_000-bkkpn31}
+  - {type: xml-element, offset: 84, content: '', id: pT39p0343a0501_end, name: p, role: close, attrs: {'xml:id': pT39p0343a0501, style: 'margin-left:2em'}}
+  - {type: line-break, offset: 84, content: '', id: KR6i0332_T_000-0343a12, ed: T, 'n': 0343a12}
+  - {type: xml-element, offset: 84, content: '', id: pT39p0343a1201, name: p, role: open, attrs: {'xml:id': pT39p0343a1201, style: 'margin-left:2em'}}
+  - {type: xml-element, offset: 91, content: '', id: pT39p0343a1201_end, name: p, role: close, attrs: {'xml:id': pT39p0343a1201, style: 'margin-left:2em'}}
+  - {type: line-break, offset: 91, content: '', id: KR6i0332_T_000-0343a13, ed: T, 'n': 0343a13}
+  - {type: xml-element, offset: 91, content: '', id: pT39p0343a1301, name: p, role: open, attrs: {'xml:id': pT39p0343a1301, style: 'margin-left:2em'}}
+  - {type: xml-element, offset: 91, content: '', id: KR6i0332_T_000-bkkxmlele5, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 92, content: '', id: KR6i0332_T_000-bkkxmlele6, name: note, role: close, attrs: {place: inline}}
+  - {type: variant, offset: 92, length: 1, content: 叉X01n0008_p0235a07, 大: 又, 甲: 叉}
+  - {type: punctuation, offset: 93, content: ：, id: KR6i0332_T_000-bkkpn32}
+  - {type: punctuation, offset: 97, content: ，, id: KR6i0332_T_000-bkkpn33}
+  - {type: punctuation, offset: 101, content: ，, id: KR6i0332_T_000-bkkpn34}
+  - {type: line-break, offset: 106, content: '', id: KR6i0332_T_000-0343a14, ed: T, 'n': 0343a14}
+  - {type: punctuation, offset: 107, content: 。, id: KR6i0332_T_000-bkkpn35}
+  - {type: punctuation, offset: 114, content: 、, id: KR6i0332_T_000-bkkpn36}
+  - {type: punctuation, offset: 121, content: ，, id: KR6i0332_T_000-bkkpn37}
+  - {type: line-break, offset: 121, content: '', id: KR6i0332_T_000-0343a15, ed: T, 'n': 0343a15}
+  - {type: punctuation, offset: 125, content: ，, id: KR6i0332_T_000-bkkpn38}
+  - {type: punctuation, offset: 129, content: ？, id: KR6i0332_T_000-bkkpn39}
+  - {type: line-break, offset: 133, content: '', id: KR6i0332_T_000-0343a16, ed: T, 'n': 0343a16}
+  - {type: punctuation, offset: 139, content: 、, id: KR6i0332_T_000-bkkpn40}
+  - {type: punctuation, offset: 146, content: ，, id: KR6i0332_T_000-bkkpn41}
+  - {type: punctuation, offset: 150, content: 。, id: KR6i0332_T_000-bkkpn42}
+  - {type: line-break, offset: 150, content: '', id: KR6i0332_T_000-0343a17, ed: T, 'n': 0343a17}
+  - {type: punctuation, offset: 152, content: 《, id: KR6i0332_T_000-bkkpn43}
+  - {type: punctuation, offset: 154, content: 》, id: KR6i0332_T_000-bkkpn44}
+  - {type: punctuation, offset: 156, content: ，, id: KR6i0332_T_000-bkkpn45}
+  - {type: line-break, offset: 157, content: '', id: KR6i0332_T_000-0343a18, ed: T, 'n': 0343a18}
+  - {type: punctuation, offset: 169, content: ，, id: KR6i0332_T_000-bkkpn46}
+  - {type: line-break, offset: 170, content: '', id: KR6i0332_T_000-0343a19, ed: T, 'n': 0343a19}
+  - {type: punctuation, offset: 182, content: ，, id: KR6i0332_T_000-bkkpn47}
+  - {type: variant, offset: 182, length: 1, content: 辯, 甲: 辨}
+  - {type: line-break, offset: 187, content: '', id: KR6i0332_T_000-0343a20, ed: T, 'n': 0343a20}
+  - {type: punctuation, offset: 192, content: ？, id: KR6i0332_T_000-bkkpn48}
+  - {type: punctuation, offset: 194, content: ，, id: KR6i0332_T_000-bkkpn49}
+  - {type: line-break, offset: 204, content: '', id: KR6i0332_T_000-0343a21, ed: T, 'n': 0343a21}
+  - {type: punctuation, offset: 205, content: ，, id: KR6i0332_T_000-bkkpn50}
+  - {type: line-break, offset: 214, content: '', id: KR6i0332_T_000-0343a22, ed: T, 'n': 0343a22}
+  - {type: punctuation, offset: 222, content: ，, id: KR6i0332_T_000-bkkpn51}
+  - {type: punctuation, offset: 226, content: ，, id: KR6i0332_T_000-bkkpn52}
+  - {type: line-break, offset: 226, content: '', id: KR6i0332_T_000-0343a23, ed: T, 'n': 0343a23}
+  - {type: indent, offset: 226, content: 　, id: KR6i0332_T_000-bkkind2}
+  - {type: variant, offset: 232, length: 1, content: 通, 甲: 了}
+  - {type: punctuation, offset: 233, content: ，, id: KR6i0332_T_000-bkkpn53}
+  - {type: punctuation, offset: 239, content: 。, id: KR6i0332_T_000-bkkpn54}
+  - {type: line-break, offset: 241, content: '', id: KR6i0332_T_000-0343a24, ed: T, 'n': 0343a24}
+  - {type: variant, offset: 248, length: 1, content: 辯, 甲: 辨}
+  - {type: punctuation, offset: 249, content: ，, id: KR6i0332_T_000-bkkpn55}
+  - {type: punctuation, offset: 257, content: ，, id: KR6i0332_T_000-bkkpn56}
+  - {type: line-break, offset: 258, content: '', id: KR6i0332_T_000-0343a25, ed: T, 'n': 0343a25}
+  - {type: punctuation, offset: 264, content: 。, id: KR6i0332_T_000-bkkpn57}
+  - {type: line-break, offset: 265, content: '', id: KR6i0332_T_000-0343a26, ed: T, 'n': 0343a26}
+  - {type: punctuation, offset: 269, content: ，, id: KR6i0332_T_000-bkkpn58}
+  - {type: punctuation, offset: 281, content: 、, id: KR6i0332_T_000-bkkpn59}
+  - {type: line-break, offset: 282, content: '', id: KR6i0332_T_000-0343a27, ed: T, 'n': 0343a27}
+  - {type: punctuation, offset: 285, content: ，, id: KR6i0332_T_000-bkkpn60}
+  - {type: punctuation, offset: 292, content: ，, id: KR6i0332_T_000-bkkpn61}
+  - {type: line-break, offset: 296, content: '', id: KR6i0332_T_000-0343a28, ed: T, 'n': 0343a28}
+  - {type: punctuation, offset: 300, content: ！, id: KR6i0332_T_000-bkkpn62}
+  - {type: punctuation, offset: 305, content: ，, id: KR6i0332_T_000-bkkpn63}
+  - {type: variant, offset: 306, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: punctuation, offset: 309, content: 、, id: KR6i0332_T_000-bkkpn64}
+  - {type: punctuation, offset: 312, content: 、, id: KR6i0332_T_000-bkkpn65}
+  - {type: line-break, offset: 313, content: '', id: KR6i0332_T_000-0343a29, ed: T, 'n': 0343a29}
+  - {type: punctuation, offset: 314, content: 、, id: KR6i0332_T_000-bkkpn66}
+  - {type: punctuation, offset: 317, content: ，, id: KR6i0332_T_000-bkkpn67}
+  - {type: punctuation, offset: 324, content: 、, id: KR6i0332_T_000-bkkpn68}
+  - {type: punctuation, offset: 328, content: ，, id: KR6i0332_T_000-bkkpn69}
+  - {type: page-break, offset: 330, content: '', id: KR6i0332_T_000-0343b, 'n': 0343b, ed: T, source_xml_id: T39.1789.0343b}
+  - {type: line-break, offset: 330, content: '', id: KR6i0332_T_000-0343b01, ed: T, 'n': 0343b01}
+  - {type: punctuation, offset: 334, content: 。, id: KR6i0332_T_000-bkkpn70}
+  - {type: punctuation, offset: 339, content: ，, id: KR6i0332_T_000-bkkpn71}
+  - {type: punctuation, offset: 345, content: 、, id: KR6i0332_T_000-bkkpn72}
+  - {type: line-break, offset: 347, content: '', id: KR6i0332_T_000-0343b02, ed: T, 'n': 0343b02}
+  - {type: punctuation, offset: 350, content: ，, id: KR6i0332_T_000-bkkpn73}
+  - {type: variant, offset: 356, length: 1, content: 則, 甲: 必}
+  - {type: variant, offset: 357, length: 1, content: 說《福州藏》（日本宮內庁書陵部藏大藏經db2第1585帖第4圖第10行）, 大: ''}
+  - {type: punctuation, offset: 358, content: 。, id: KR6i0332_T_000-bkkpn74}
+  - {type: punctuation, offset: 364, content: ，, id: KR6i0332_T_000-bkkpn75}
+  - {type: line-break, offset: 364, content: '', id: KR6i0332_T_000-0343b03, ed: T, 'n': 0343b03}
+  - {type: variant, offset: 364, length: 1, content: 唯, 甲: 惟}
+  - {type: punctuation, offset: 369, content: ，, id: KR6i0332_T_000-bkkpn76}
+  - {type: variant, offset: 369, length: 1, content: 自, 甲: ''}
+  - {type: punctuation, offset: 373, content: ，, id: KR6i0332_T_000-bkkpn77}
+  - {type: variant, offset: 375, length: 1, content: 意X18n0333_p0087a04, 大: 章, 甲: 意}
+  - {type: punctuation, offset: 379, content: ，, id: KR6i0332_T_000-bkkpn78}
+  - {type: line-break, offset: 381, content: '', id: KR6i0332_T_000-0343b04, ed: T, 'n': 0343b04}
+  - {type: punctuation, offset: 383, content: ，, id: KR6i0332_T_000-bkkpn79}
+  - {type: variant, offset: 384, length: 1, content: 辯, 甲: 辨}
+  - {type: punctuation, offset: 387, content: ，, id: KR6i0332_T_000-bkkpn80}
+  - {type: punctuation, offset: 391, content: 。, id: KR6i0332_T_000-bkkpn81}
+  - {type: line-break, offset: 393, content: '', id: KR6i0332_T_000-0343b05, ed: T, 'n': 0343b05}
+  - {type: punctuation, offset: 404, content: ，, id: KR6i0332_T_000-bkkpn82}
+  - {type: line-break, offset: 406, content: '', id: KR6i0332_T_000-0343b06, ed: T, 'n': 0343b06}
+  - {type: variant, offset: 417, length: 26, content: 所有境界如來藏門。大慧！未來現在菩薩摩訶薩不應作我見計著。」P177n1701_p0814a03L150n1617_p0340b08, 大: ''}
+  - {type: punctuation, offset: 419, content: 。, id: KR6i0332_T_000-bkkpn83}
+  - {type: xml-element, offset: 419, content: '', id: pT39p0343a1301_end, name: p, role: close, attrs: {'xml:id': pT39p0343a1301, style: 'margin-left:2em'}}
+  - {type: xml-element, offset: 419, content: '', id: pT39p0343b0614, name: p, role: open, attrs: {'xml:id': pT39p0343b0614, 'cb:place': inline}}
+  - {type: xml-element, offset: 419, content: '', id: KR6i0332_T_000-bkkxmlele7, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 419, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: xml-element, offset: 420, content: '', id: KR6i0332_T_000-bkkxmlele8, name: note, role: close, attrs: {place: inline}}
+  - {type: xml-element, offset: 421, content: '', id: KR6i0332_T_000-bkkxmlele9, name: note, role: open, attrs: {place: inline}}
+  - {type: punctuation, offset: 423, content: 、, id: KR6i0332_T_000-bkkpn84}
+  - {type: variant, offset: 424, length: 1, content: 玘, 大: 󰃗}
+  - {type: xml-element, offset: 425, content: '', id: KR6i0332_T_000-bkkxmlele10, name: note, role: close, attrs: {place: inline}}
+  - {type: line-break, offset: 425, content: '', id: KR6i0332_T_000-0343b07, ed: T, 'n': 0343b07}
+  - {type: line-break, offset: 427, content: '', id: KR6i0332_T_000-0343b08, ed: T, 'n': 0343b08}
+  - {type: indent, offset: 427, content: 　, id: KR6i0332_T_000-bkkind3}
+  - {type: variant, offset: 430, length: 1, content: 惟, 甲: 唯}
+  - {type: line-break, offset: 431, content: '', id: KR6i0332_T_000-0343b09, ed: T, 'n': 0343b09}
+  - {type: punctuation, offset: 433, content: ，, id: KR6i0332_T_000-bkkpn85}
+  - {type: punctuation, offset: 435, content: 《, id: KR6i0332_T_000-bkkpn86}
+  - {type: punctuation, offset: 437, content: 》, id: KR6i0332_T_000-bkkpn87}
+  - {type: punctuation, offset: 437, content: 、, id: KR6i0332_T_000-bkkpn88}
+  - {type: punctuation, offset: 437, content: 《, id: KR6i0332_T_000-bkkpn89}
+  - {type: punctuation, offset: 439, content: 》, id: KR6i0332_T_000-bkkpn90}
+  - {type: punctuation, offset: 439, content: 、, id: KR6i0332_T_000-bkkpn91}
+  - {type: punctuation, offset: 439, content: 《, id: KR6i0332_T_000-bkkpn92}
+  - {type: punctuation, offset: 441, content: 》, id: KR6i0332_T_000-bkkpn93}
+  - {type: punctuation, offset: 443, content: ，, id: KR6i0332_T_000-bkkpn94}
+  - {type: variant, offset: 443, length: 497, content: 答中先約法判異。言我說如來藏初無我相，但為顯真破妄，故說我與無我，不同外道妄計之我。言空、無相、無願者，三空也，空是性空，無相是相空，無願是性相俱空，無所願也。如、實際，是真如、實際也。法性，法名軌則，性名不改。法身者，師軌法性，還以法性為身。涅槃者，滅度也。或說離自性、或說不生不滅、或說本來寂靜、或說自性涅槃，如是諸句皆如來藏之異名。然如來以種種名演說如來藏義，為令眾生離我，但機樂不同，懼聞無我之名者，說離妄想無所有境界，離妄即無我，是為如來藏門。門者能通，欲眾生從此門而入，故戒云「不應計著」。「譬如陶家，於一泥聚，以人工、水木、輪繩方便作種種器。如來亦復如是，於法無我離一切妄想相，以種種智慧善巧方便，或說如來藏、或說無我。以是因緣故說如來藏，不同外道所說之我，是名說如來藏。開引計我諸外道故，說如來藏，令離不實我見妄想，入三解脫境界，希望疾得阿耨多羅三藐三菩提。是故如來、應供、等正覺作如是說如來之藏；若不如是則同外道。是故大慧！為離外道見故，當依無我如來之藏。」譬如下，引喻結顯。泥聚一也，本無定器，陶家以作工方便故成種種器，喻法無我亦一也，本無定名，以智慧方便說種種名，如前空、無相至涅槃等是也。故結云「或說如來藏、或說無我。」名雖不同，義則是一，蓋開引著我外道說如來藏，本令離著，入三脫門，成等正覺，豈同外道神我之見邪？三解脫者，性淨解脫、圓淨解脫、方便淨解脫也。P177n1701_p0814a03L150n1617_p0340b08, 大: ''}
+  - {type: punctuation, offset: 448, content: ，, id: KR6i0332_T_000-bkkpn95}
+  - {type: line-break, offset: 448, content: '', id: KR6i0332_T_000-0343b10, ed: T, 'n': 0343b10}
+  - {type: punctuation, offset: 452, content: ，, id: KR6i0332_T_000-bkkpn96}
+  - {type: punctuation, offset: 456, content: ，, id: KR6i0332_T_000-bkkpn97}
+  - {type: variant, offset: 456, length: 1, content: 品, 甲: 品第一}
+  - {type: punctuation, offset: 462, content: ？, id: KR6i0332_T_000-bkkpn98}
+  - {type: xml-element, offset: 462, content: '', id: KR6i0332_T_000-bkkxmlele11, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 463, content: '', id: KR6i0332_T_000-bkkxmlele12, name: note, role: close, attrs: {place: inline}}
+  - {type: line-break, offset: 465, content: '', id: KR6i0332_T_000-0343b11, ed: T, 'n': 0343b11}
+  - {type: punctuation, offset: 468, content: ，, id: KR6i0332_T_000-bkkpn99}
+  - {type: variant, offset: 469, length: 1, content: 明P178n1701_p0092a02L150n1617_p0439b07, 大: 名}
+  - {type: punctuation, offset: 472, content: ，, id: KR6i0332_T_000-bkkpn100}
+  - {type: line-break, offset: 477, content: '', id: KR6i0332_T_000-0343b12, ed: T, 'n': 0343b12}
+  - {type: punctuation, offset: 479, content: ，, id: KR6i0332_T_000-bkkpn101}
+  - {type: punctuation, offset: 485, content: ，, id: KR6i0332_T_000-bkkpn102}
+  - {type: variant, offset: 485, length: 1, content: 住, 甲: 住雖住此相}
+  - {type: punctuation, offset: 487, content: 《, id: KR6i0332_T_000-bkkpn103}
+  - {type: punctuation, offset: 489, content: 》, id: KR6i0332_T_000-bkkpn104}
+  - {type: punctuation, offset: 489, content: 、, id: KR6i0332_T_000-bkkpn105}
+  - {type: punctuation, offset: 489, content: 《, id: KR6i0332_T_000-bkkpn106}
+  - {type: punctuation, offset: 491, content: 》, id: KR6i0332_T_000-bkkpn107}
+  - {type: punctuation, offset: 493, content: ，, id: KR6i0332_T_000-bkkpn108}
+  - {type: variant, offset: 493, length: 1, content: 夫P178n1701_p0032a06L150n1617_p0399b11, 大: 大, 甲: 夫}
+  - {type: line-break, offset: 494, content: '', id: KR6i0332_T_000-0343b13, ed: T, 'n': 0343b13}
+  - {type: line-break, offset: 506, content: '', id: KR6i0332_T_000-0343b14, ed: T, 'n': 0343b14}
+  - {type: indent, offset: 506, content: 　, id: KR6i0332_T_000-bkkind4}
+  - {type: variant, offset: 508, length: 1, content: 粗, 甲: 麁}
+  - {type: punctuation, offset: 510, content: 。, id: KR6i0332_T_000-bkkpn109}
+  - {type: punctuation, offset: 511, content: 《, id: KR6i0332_T_000-bkkpn110}
+  - {type: variant, offset: 511, length: 1, content: 惟, 甲: 唯}
+  - {type: punctuation, offset: 513, content: 》, id: KR6i0332_T_000-bkkpn111}
+  - {type: variant, offset: 514, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 518, length: 1, content: 十, 甲: 二}
+  - {type: line-break, offset: 522, content: '', id: KR6i0332_T_000-0343b15, ed: T, 'n': 0343b15}
+  - {type: punctuation, offset: 524, content: ，, id: KR6i0332_T_000-bkkpn112}
+  - {type: punctuation, offset: 529, content: ，, id: KR6i0332_T_000-bkkpn113}
+  - {type: punctuation, offset: 533, content: ，, id: KR6i0332_T_000-bkkpn114}
+  - {type: line-break, offset: 534, content: '', id: KR6i0332_T_000-0343b16, ed: T, 'n': 0343b16}
+  - {type: indent, offset: 534, content: 　, id: KR6i0332_T_000-bkkind5}
+  - {type: punctuation, offset: 537, content: 。, id: KR6i0332_T_000-bkkpn115}
+  - {type: xml-element, offset: 539, content: '', id: KR6i0332_T_000-bkkxmlele13, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 540, content: '', id: KR6i0332_T_000-bkkxmlele14, name: note, role: close, attrs: {place: inline}}
+  - {type: punctuation, offset: 545, content: ，, id: KR6i0332_T_000-bkkpn116}
+  - {type: punctuation, offset: 549, content: ，, id: KR6i0332_T_000-bkkpn117}
+  - {type: line-break, offset: 550, content: '', id: KR6i0332_T_000-0343b17, ed: T, 'n': 0343b17}
+  - {type: punctuation, offset: 558, content: 。, id: KR6i0332_T_000-bkkpn118}
+  - {type: line-break, offset: 560, content: '', id: KR6i0332_T_000-0343b18, ed: T, 'n': 0343b18}
+  - {type: indent, offset: 560, content: 　, id: KR6i0332_T_000-bkkind6}
+  - {type: punctuation, offset: 565, content: ，, id: KR6i0332_T_000-bkkpn119}
+  - {type: line-break, offset: 566, content: '', id: KR6i0332_T_000-0343b19, ed: T, 'n': 0343b19}
+  - {type: punctuation, offset: 571, content: ，, id: KR6i0332_T_000-bkkpn120}
+  - {type: punctuation, offset: 582, content: 。, id: KR6i0332_T_000-bkkpn121}
+  - {type: xml-element, offset: 582, content: '', id: pT39p0343b0614_end, name: p, role: close, attrs: {'xml:id': pT39p0343b0614, 'cb:place': inline}}
+  - {type: line-break, offset: 582, content: '', id: KR6i0332_T_000-0343b20, ed: T, 'n': 0343b20}
+  - {type: xml-element, offset: 582, content: '', id: pT39p0343b2001, name: p, role: open, attrs: {'xml:id': pT39p0343b2001, style: 'margin-left:1em'}}
+  - {type: indent, offset: 589, content: 　, id: KR6i0332_T_000-bkkind7}
+  - {type: variant, offset: 590, length: 1, content: 序, 甲: 天界善世禪寺住持臣僧宗泐謹序演福天台教寺前住持臣僧如󰃗}
+  - {type: xml-element, offset: 591, content: '', id: pT39p0343b2001_end, name: p, role: close, attrs: {'xml:id': pT39p0343b2001, style: 'margin-left:1em'}}
+  - {type: line-break, offset: 591, content: '', id: KR6i0332_T_000-0343b21, ed: T, 'n': 0343b21}
+  - {type: line-break, offset: 591, content: '', id: KR6i0332_T_000-0343b22, ed: T, 'n': 0343b22}
+  - {type: line-break, offset: 591, content: '', id: KR6i0332_T_000-0343b23, ed: T, 'n': 0343b23}
+  - {type: variant, offset: 608, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 631, length: 2, content: 四禪P178n1701_p0092a10L150n1617_p0439b15, 大: 四, 甲: 四禪}
+  - {type: variant, offset: 654, length: 1, content: 示, 甲: 示同行者}
+  - {type: variant, offset: 665, length: 3, content: 同行者, 甲: ''}
+  - {type: variant, offset: 706, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 753, length: 1, content: 名, 甲: 言}
+  - {type: variant, offset: 767, length: 1, content: 惟, 甲: 唯}
+  - {type: variant, offset: 770, length: 1, content: 為, 甲: 為眾}
+  - {type: variant, offset: 783, length: 1, content: 別, 甲: 別也}
+  - {type: variant, offset: 817, length: 1, content: 識, 甲: 識藏}
+  - {type: variant, offset: 847, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 922, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 923, length: 1, content: 墮, 甲: 墮}
+  - {type: variant, offset: 940, length: 13, content: 爾時世尊欲重宣此義而說偈言P177n1701_p0814a03L150n1617_p0340b08, 大: ''}
+  - {type: variant, offset: 949, length: 2, content: 幻夢, 甲: 夢幻}
+  - {type: variant, offset: 1002, length: 1, content: 常, 甲: 甞}
+  - {type: variant, offset: 1007, length: 1, content: 之, 甲: 知}
+  - {type: variant, offset: 1120, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 1136, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 1180, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 1280, length: 1, content: 常, 甲: 甞}
+  - {type: variant, offset: 1302, length: 1, content: 應, 甲: 因}
+  - {type: variant, offset: 1352, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 1380, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 所有境界如來藏門。大慧！未來現}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 在菩薩摩訶薩不應作我見計著。」}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 答中先約}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 法判異。言我說如來藏初無我相，但為顯真}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 破妄，故說我與無我，不同外道妄計之我。言}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 空、無相、無願者，三空也，空是性空，無相是相}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 空，無願是性相俱空，無所願也。如、實際，是真}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 如、實際也。法性，法名軌則，性名不改。法身者，}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 師軌法性，還以法性為身。涅槃者，滅度也。或}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 說離自性、或說不生不滅、或說本來寂靜、或}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 說自性涅槃，如是諸句皆如來藏之異名。然}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 如來以種種名演說如來藏義，為令眾生離}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 我，但機樂不同，懼聞無我之名者，說離妄想}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 無所有境界，離妄即無我，是為如來藏門。門}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 者能通，欲眾生從此門而入，故戒云「不應計}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 著」。}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 「譬如陶家，於一泥聚，以人工、水木、輪繩方便}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 作種種器。如來亦復如是，於法無我離一切}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 妄想相，以種種智慧善巧方便，或說如來}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 藏、或說無我。以是因緣故說如來藏，不同外}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 道所說之我，是名說如來藏。開引計我諸外}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 道故，說如來藏，令離不實我見妄想，入三解}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 脫境界，希望疾得阿耨多羅三藐三菩提。是}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 故如來、應供、等正覺作如是說如來之藏；若}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 不如是則同外道。是故大慧！為離外道見故，}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 當依無我如來之藏。」}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 譬如下，引喻結顯。泥}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 聚一也，本無定器，陶家以作工方便故成種}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 種器，喻法無我亦一也，本無定名，以智慧方}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 便說種種名，如前空、無相至涅槃等是也。故}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 結云「或說如來藏、或說無我。」名雖不同，義則}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 是一，蓋開引著我外道說如來藏，本令離著，}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 入三脫門，成等正覺，豈同外道神我之見邪？}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 三解脫者，性淨解脫、圓淨解脫、方便淨解脫}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 也。}
+  - {type: variant, offset: 1453, length: 0, content: P177n1701_p0816a08L150n1617_p0342a08, 大: 爾時世尊欲重宣此義而說偈言：}
+  - {type: variant, offset: 1468, length: 1, content: 形, 甲: 文}
+  - {type: variant, offset: 1511, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 1537, length: 1, content: 彼, 甲: 比}
+  - {type: variant, offset: 1537, length: 1, content: 覺P178n1701_p0004b03L150n1617_p0382a13, 大: 學}
+  - {type: variant, offset: 1547, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 1599, length: 1, content: 害, 甲: 害之}
+  - {type: variant, offset: 1606, length: 1, content: 竟P178n1701_p0004b05L150n1617_p0382a15, 大: 境, 甲: 竟}
+  - {type: variant, offset: 1620, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 1623, length: 1, content: 云, 甲: 謂}
+  - {type: variant, offset: 1651, length: 1, content: 答, 甲: 答中}
+  - {type: variant, offset: 1717, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 1725, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 1781, length: 2, content: 識藏, 甲: 藏識}
+  - {type: variant, offset: 1791, length: 2, content: 愚夫, 甲: 夫愚}
+  - {type: variant, offset: 1838, length: 1, content: 業, 甲: 業者}
+  - {type: variant, offset: 1909, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 1936, length: 1, content: 問, 甲: 問謂}
+  - {type: variant, offset: 1940, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 1978, length: 1, content: 往, 甲: ''}
+  - {type: variant, offset: 2024, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 2029, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 2039, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 2060, length: 1, content: 變, 甲: 遍}
+  - {type: variant, offset: 2073, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 2103, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 2123, length: 1, content: 亦L150n1617_p0419a05, 大: 不, 甲: ''}
+  - {type: variant, offset: 2188, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 2191, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 2222, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 2226, length: 1, content: 云, 甲: ''}
+  - {type: variant, offset: 2235, length: 1, content: 了P178n1701_p0062a01L150n1617_p0419a11, 大: 子, 甲: 了}
+  - {type: variant, offset: 2240, length: 1, content: 至, 甲: 之}
+  - {type: variant, offset: 2256, length: 1, content: 嘗P178n1701_p0006a06L150n1617_p0383b01, 大: 常}
+  - {type: variant, offset: 2264, length: 1, content: 誡, 甲: 戒}
+  - {type: variant, offset: 2346, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 2350, length: 1, content: 云, 甲: ''}
+  - {type: variant, offset: 2377, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 2381, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 2398, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 2468, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 2588, length: 1, content: 二L150n1617_p0364b14, 大: 一, 甲: 二}
+  - {type: variant, offset: 2616, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 2619, length: 1, content: 云, 甲: ''}
+  - {type: variant, offset: 2637, length: 1, content: 非, 甲: 言}
+  - {type: variant, offset: 2648, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 2652, length: 1, content: 云, 甲: ''}
+  - {type: variant, offset: 2710, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 2714, length: 1, content: 云, 甲: ''}
+  - {type: variant, offset: 2733, length: 1, content: 幾, 甲: 幾種}
+  - {type: variant, offset: 2750, length: 1, content: 識P178n1701_p0097a03L150n1617_p0443a03, 大: 慧}
+  - {type: variant, offset: 2762, length: 1, content: 燈, 甲: 鐙}
+  - {type: variant, offset: 2786, length: 1, content: 等, 甲: 妄想}
+  - {type: variant, offset: 2828, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 2837, length: 1, content: 諸, 甲: 謂}
+  - {type: variant, offset: 2883, length: 1, content: 耶, 甲: 邪}
+  - {type: variant, offset: 2892, length: 1, content: 如P177n1701_p0819b02J05n0112_p0675b27, 大: 加}
+  - {type: variant, offset: 2893, length: 1, content: 二, 甲: 一}
+  - {type: variant, offset: 2921, length: 1, content: 耶, 甲: 邪}
+  - {type: variant, offset: 2924, length: 1, content: 耶, 甲: 邪}
+  - {type: variant, offset: 2931, length: 1, content: 婆, 甲: 呵}
+  - {type: variant, offset: 2967, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 2970, length: 1, content: 云, 甲: ''}
+  - {type: variant, offset: 2986, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 2989, length: 1, content: 云, 甲: ''}
+  - {type: variant, offset: 3008, length: 1, content: 仙, 甲: 僊}
+  - {type: variant, offset: 3017, length: 1, content: 密, 甲: 舊註引密}
+  - {type: variant, offset: 3022, length: 2, content: 第二, 甲: ''}
+  - {type: variant, offset: 3055, length: 1, content: 問, 甲: 此問}
+  - {type: variant, offset: 3063, length: 1, content: 性P178n1701_p0097b08L150n1617_p0443b03, 大: 怪}
+  - {type: variant, offset: 3070, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 3085, length: 1, content: 即, 甲: ''}
+  - {type: variant, offset: 3093, length: 1, content: 黎, 甲: 梨}
+  - {type: variant, offset: 3094, length: 1, content: 云, 甲: 謂}
+  - {type: variant, offset: 3131, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 3134, length: 1, content: 云, 甲: ''}
+  - {type: variant, offset: 3166, length: 1, content: 例, 甲: 列}
+  - {type: variant, offset: 3257, length: 10, content: 云何象馬鹿？云何而捕取, 甲: 問草木之生誰使之然}
+  - {type: variant, offset: 3267, length: 9, content: 問草木之生誰使之然, 甲: 云何象馬鹿云何而捕取}
+  - {type: variant, offset: 3276, length: 1, content: 象, 甲: 問象}
+  - {type: variant, offset: 3282, length: 4, content: 又復誰能, 甲: 誰復}
+  - {type: variant, offset: 3288, length: 1, content: 何, 甲: 云何為卑陋何}
+  - {type: variant, offset: 3307, length: 1, content: 以, 甲: 已}
+  - {type: variant, offset: 3341, length: 1, content: 覺P178n1701_p0038a08L150n1617_p0403b13, 大: 學}
+  - {type: variant, offset: 3367, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 3400, length: 2, content: 而生, 甲: ''}
+  - {type: variant, offset: 3402, length: 1, content: 文M68n1620_p0135b13, 大: 又, 甲: 文}
+  - {type: variant, offset: 3426, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 3491, length: 2, content: 經》云, 甲: ''}
+  - {type: variant, offset: 3579, length: 1, content: 繞, 甲: 遶}
+  - {type: variant, offset: 3598, length: 1, content: 耶, 甲: ''}
+  - {type: variant, offset: 3626, length: 1, content: 熟, 甲: 熱}
+  - {type: variant, offset: 3633, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 3673, length: 1, content: 起, 甲: ''}
+  - {type: variant, offset: 3675, length: 1, content: 繞, 甲: 遶}
+  - {type: variant, offset: 3691, length: 1, content: 住, 甲: 然}
+  - {type: variant, offset: 3701, length: 1, content: 起, 甲: ''}
+  - {type: variant, offset: 3706, length: 1, content: 干P177n1701_p0789a05J05n0112_p0669c22, 大: 于}
+  - {type: variant, offset: 3708, length: 1, content: 色, 甲: ''}
+  - {type: variant, offset: 3721, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 3766, length: 1, content: 熟, 甲: 熱}
+  - {type: variant, offset: 3781, length: 1, content: 以, 甲: 謂}
+  - {type: variant, offset: 3825, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 3835, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 3863, length: 1, content: 果, 甲: 報}
+  - {type: variant, offset: 3870, length: 1, content: 妄, 甲: 忘}
+  - {type: variant, offset: 3880, length: 1, content: 結, 甲: 相}
+  - {type: variant, offset: 3983, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 4005, length: 1, content: 嘗P178n1701_p0065b08L150n1617_p0421b13, 大: 常, 甲: 嘗}
+  - {type: variant, offset: 4022, length: 1, content: 戒P177n1701_p0789b10L150n1617_p0324b15, 大: 界, 甲: 戒}
+  - {type: variant, offset: 4094, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 4097, length: 1, content: 云, 甲: ''}
+  - {type: variant, offset: 4187, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 4205, length: 1, content: 也, 甲: 謂功行已辨也}
+  - {type: variant, offset: 4212, length: 1, content: 夫, 大: 未}
+  - {type: variant, offset: 4213, length: 1, content: 嘗, 大: 常, 甲: 甞}
+  - {type: variant, offset: 4220, length: 1, content: 被P178n1701_p0066a07L150n1617_p0422a07, 大: 彼}
+  - {type: variant, offset: 4260, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 4264, length: 1, content: 云, 甲: ''}
+  - {type: variant, offset: 4372, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 4398, length: 1, content: 誡, 甲: 戒}
+  - {type: variant, offset: 4404, length: 1, content: 愍, 甲: 憫}
+  - {type: variant, offset: 4406, length: 1, content: 說T39n1789_p0418a28, 大: 脫}
+  - {type: variant, offset: 4496, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 4499, length: 1, content: 云, 甲: ''}
+  - {type: variant, offset: 4514, length: 1, content: 此L150n1617_p0367b06, 大: 比, 甲: 此}
+  - {type: variant, offset: 4523, length: 1, content: 曰, 甲: 言}
+  - {type: variant, offset: 4539, length: 1, content: 含, 大: 舍}
+  - {type: variant, offset: 4543, length: 1, content: 曰, 甲: 言}
+  - {type: variant, offset: 4575, length: 1, content: 含, 大: 舍}
+  - {type: variant, offset: 4644, length: 1, content: 有, 甲: 有無}
+  - {type: variant, offset: 4652, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 4662, length: 1, content: 誡, 甲: 戒}
+  - {type: variant, offset: 4674, length: 1, content: 含, 大: 舍}
+  - {type: variant, offset: 4704, length: 1, content: 含, 大: 舍, 甲: 含}
+  - {type: variant, offset: 4772, length: 1, content: 此, 甲: 其}
+  - {type: variant, offset: 4784, length: 1, content: 皆, 甲: 昔}
+  - {type: variant, offset: 4840, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 4842, length: 1, content: 者, 甲: ''}
+  - {type: variant, offset: 4854, length: 1, content: 說, 甲: 得}
+  - {type: variant, offset: 4875, length: 1, content: 是, 甲: ''}
+  - {type: variant, offset: 4886, length: 1, content: 鼈, 甲: 鱉}
+  - {type: variant, offset: 4905, length: 1, content: 性P177n1701_p0791b07L150n1617_p0326a07, 大: 心, 甲: ''}
+  - {type: variant, offset: 4918, length: 1, content: 誡, 甲: 戒}
+  - {type: variant, offset: 4986, length: 1, content: 見, 甲: 句}
+  - {type: variant, offset: 5008, length: 1, content: 鼈, 甲: 鱉}
+  - {type: variant, offset: 5073, length: 1, content: 等, 甲: 無常}
+  - {type: variant, offset: 5076, length: 2, content: 合云, 甲: 者}
+  - {type: variant, offset: 5100, length: 1, content: 義, 甲: 實}
+  - {type: variant, offset: 5111, length: 1, content: 等, 甲: 等者}
+  - {type: variant, offset: 5112, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 5159, length: 1, content: 等, 甲: 本願}
+  - {type: variant, offset: 5161, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 5219, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 5224, length: 1, content: 現, 甲: 所現}
+  - {type: variant, offset: 5286, length: 1, content: 也, 甲: 邪}
+  - {type: variant, offset: 5301, length: 1, content: 塵, 甲: 亦塵}
+  - {type: variant, offset: 5389, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 5474, length: 1, content: 塵, 甲: 壓}
+  - {type: variant, offset: 5547, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 5600, length: 1, content: 揵, 甲: 犍}
+  - {type: variant, offset: 5621, length: 1, content: 無, 甲: ''}
+  - {type: variant, offset: 5626, length: 1, content: 無, 甲: ''}
+  - {type: variant, offset: 5641, length: 1, content: 婆, 甲: 婆城}
+  - {type: variant, offset: 5660, length: 1, content: 是, 甲: 來}
+  - {type: variant, offset: 5770, length: 1, content: 此, 甲: ''}
+  - {type: variant, offset: 5804, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 5889, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 5916, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 5920, length: 1, content: 種, 甲: 種及}
+  - {type: variant, offset: 5952, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 5970, length: 1, content: 惟, 甲: 唯}
+  - {type: variant, offset: 5977, length: 2, content: 知覺, 甲: 覺知}
+  - {type: variant, offset: 5993, length: 1, content: 乾, 甲: 揵}
+  - {type: variant, offset: 6004, length: 1, content: 乾, 甲: 揵}
+  - {type: variant, offset: 6013, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 6036, length: 1, content: 吒, 甲: 吒者}
+  - {type: variant, offset: 6134, length: 1, content: 乾, 甲: 揵}
+  - {type: variant, offset: 6176, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 6232, length: 1, content: 立, 甲: 立也}
+  - {type: variant, offset: 6275, length: 1, content: 名, 甲: 斥}
+  - {type: variant, offset: 6299, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 6319, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 6339, length: 1, content: 生, 甲: 生妄想}
+  - {type: variant, offset: 6362, length: 1, content: 惟, 甲: 唯}
+  - {type: variant, offset: 6368, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 6369, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 6392, length: 1, content: 一P177n1701_p0827b03L150n1617_p0349b08, 大: 二}
+  - {type: variant, offset: 6467, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 6493, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 6542, length: 1, content: 惟, 甲: 唯}
+  - {type: variant, offset: 6601, length: 1, content: 乾, 甲: 揵}
+  - {type: variant, offset: 6635, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 6660, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 6691, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 6706, length: 1, content: 叵, 甲: 不可}
+  - {type: variant, offset: 6725, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 6730, length: 1, content: 乾, 甲: 揵}
+  - {type: variant, offset: 6739, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 6825, length: 1, content: 末X17n0323_p0178b21, 大: 未}
+  - {type: variant, offset: 6829, length: 1, content: 乾, 甲: 揵}
+  - {type: variant, offset: 6881, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 6893, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 6896, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 6900, length: 1, content: 揵, 甲: 犍}
+  - {type: variant, offset: 6905, length: 1, content: 揵, 甲: 犍}
+  - {type: variant, offset: 6983, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 6993, length: 1, content: 亦, 甲: 以}
+  - {type: variant, offset: 7002, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 7016, length: 1, content: 熟, 甲: 熱}
+  - {type: variant, offset: 7041, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 7075, length: 1, content: 處, 甲: 何處}
+  - {type: variant, offset: 7077, length: 1, content: 熟, 甲: 熱}
+  - {type: variant, offset: 7132, length: 4, content: 津潤等性, 甲: 津潤等性}
+  - {type: variant, offset: 7138, length: 4, content: 四大色相, 甲: 四大色相}
+  - {type: variant, offset: 7202, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 7208, length: 1, content: 即, 甲: 既}
+  - {type: variant, offset: 7212, length: 1, content: 者, 甲: 非我者}
+  - {type: variant, offset: 7221, length: 2, content: 結勸, 甲: 勸結}
+  - {type: variant, offset: 7233, length: 1, content: 見, 甲: 見然此言七識者非前明八識處所明乃是第七阿陀那識若分對而言正屬二乘識也}
+  - {type: variant, offset: 7284, length: 1, content: 滅, 甲: 減}
+  - {type: variant, offset: 7298, length: 1, content: 熟, 甲: 熱}
+  - {type: variant, offset: 7302, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 7313, length: 2, content: 渴鹿, 甲: 鹿渴}
+  - {type: variant, offset: 7339, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 7407, length: 1, content: 惟, 甲: 唯}
+  - {type: variant, offset: 7409, length: 1, content: 若, 甲: ''}
+  - {type: variant, offset: 7412, length: 1, content: 由, 甲: 有}
+  - {type: variant, offset: 7412, length: 1, content: 生, 甲: 自生}
+  - {type: variant, offset: 7437, length: 1, content: 揵, 甲: 犍}
+  - {type: variant, offset: 7443, length: 1, content: 熱P177n1701_p0830a06L150n1617_p0351b01, 大: 熟, 甲: 熱}
+  - {type: variant, offset: 7486, length: 1, content: 密P178n1701_p0107b01L150n1617_p0450a01, 大: 蜜, 甲: 密}
+  - {type: variant, offset: 7494, length: 1, content: 此, 甲: 此之}
+  - {type: variant, offset: 7498, length: 1, content: 熟, 甲: 熱}
+  - {type: variant, offset: 7505, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 7540, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 7553, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 7559, length: 1, content: 喻, 甲: 像}
+  - {type: variant, offset: 7636, length: 1, content: 皆, 甲: 長}
+  - {type: variant, offset: 7763, length: 1, content: 由M68n1620_p0164a18L150n1617_p0450a14, 大: 田, 甲: 由}
+  - {type: variant, offset: 7837, length: 1, content: 惟, 甲: 唯}
+  - {type: variant, offset: 7838, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 7854, length: 1, content: 蜜, 甲: 密}
+  - {type: variant, offset: 7900, length: 1, content: 蜜, 甲: 密}
+  - {type: variant, offset: 7935, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 7936, length: 1, content: 蜜, 甲: 密}
+  - {type: variant, offset: 7945, length: 1, content: 燈, 甲: 鐙}
+  - {type: variant, offset: 7961, length: 1, content: 蜜, 甲: 密}
+  - {type: variant, offset: 7977, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 7978, length: 1, content: 蜜, 甲: 密}
+  - {type: variant, offset: 7985, length: 1, content: 燈, 甲: 鐙}
+  - {type: variant, offset: 7987, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 7989, length: 2, content: 此識, 甲: 體性}
+  - {type: variant, offset: 8001, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 8041, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 8056, length: 1, content: 惟, 甲: 唯}
+  - {type: variant, offset: 8168, length: 1, content: 常, 甲: 甞}
+  - {type: variant, offset: 8203, length: 1, content: 性L150n1617_p0330b14, 大: 生, 甲: 性}
+  - {type: variant, offset: 8207, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 8235, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 8241, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 8249, length: 1, content: 蜜, 甲: 密}
+  - {type: variant, offset: 8360, length: 1, content: 者, 甲: 謂}
+  - {type: variant, offset: 8363, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 8365, length: 1, content: 者, 甲: 謂}
+  - {type: variant, offset: 8368, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 8394, length: 1, content: 一, 甲: 二}
+  - {type: variant, offset: 8396, length: 1, content: 佛P178n1701_p0049b04L150n1617_p0411a14, 大: 薩}
+  - {type: variant, offset: 8418, length: 1, content: 干P178n1701_p0075b10L150n1617_p0428b05, 大: 千, 甲: 于}
+  - {type: variant, offset: 8426, length: 1, content: 焉, 甲: 馬}
+  - {type: variant, offset: 8457, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 8459, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 8482, length: 1, content: 常, 甲: 嘗}
+  - {type: variant, offset: 8484, length: 1, content: 惟, 甲: 唯}
+  - {type: variant, offset: 8511, length: 1, content: 千, 甲: 于}
+  - {type: variant, offset: 8523, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 8546, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 8592, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 8668, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 8739, length: 1, content: 何P178n1701_p0110a05L150n1617_p0451b10, 大: 可, 甲: 何}
+  - {type: variant, offset: 8797, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 8940, length: 1, content: 本, 甲: 自}
+  - {type: variant, offset: 8994, length: 1, content: 成, 甲: 得}
+  - {type: variant, offset: 8998, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 9005, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 9008, length: 0, content: T16n0670_p0483b05, 大: 若, 甲: ''}
+  - {type: variant, offset: 9030, length: 1, content: 相, 甲: 想}
+  - {type: variant, offset: 9050, length: 1, content: 善, 甲: ''}
+  - {type: variant, offset: 9051, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 9242, length: 1, content: 有, 甲: 有法}
+  - {type: variant, offset: 9283, length: 2, content: 此乃, 甲: ''}
+  - {type: variant, offset: 9285, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 9386, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 9392, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 9466, length: 1, content: 王, 甲: 生}
+  - {type: variant, offset: 9479, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 9600, length: 1, content: 仍P178n1701_p0112a04L150n1617_p0453a04, 大: 乃}
+  - {type: variant, offset: 9615, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 9659, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 9698, length: 1, content: 例P177n1701_p0866a09L150n1617_p0375a09, 大: 列, 甲: 例}
+  - {type: variant, offset: 9701, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 9704, length: 1, content: 斷, 甲: 若斷}
+  - {type: variant, offset: 9720, length: 1, content: 合, 甲: 合之}
+  - {type: variant, offset: 9734, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 9742, length: 1, content: 狀P178n1701_p0022b08L150n1617_p0384b03, 大: 床, 甲: 狀}
+  - {type: variant, offset: 9877, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 9898, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 9900, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 9967, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 9998, length: 2, content: 無二, 甲: 二無}
+  - {type: variant, offset: 10043, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 10078, length: 1, content: 而, 甲: ''}
+  - {type: variant, offset: 10166, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 10178, length: 1, content: 惟, 甲: 唯}
+  - {type: variant, offset: 10228, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 10411, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 10444, length: 1, content: 昧P177n1701_p0837a01L150n1617_p0356a01, 大: 時}
+  - {type: variant, offset: 10473, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 10530, length: 1, content: 嘗P178n1701_p0024b02L150n1617_p0395b07, 大: 常}
+  - {type: variant, offset: 10540, length: 2, content: 耨阿, 甲: 阿耨}
+  - {type: variant, offset: 10541, length: 1, content: 輪P178n1701_p0113b09L150n1617_p0454a09, 大: 論}
+  - {type: variant, offset: 10574, length: 1, content: 惟, 甲: 唯}
+  - {type: variant, offset: 10633, length: 1, content: 起P178n1701_p0080b10L150n1617_p0431b15, 大: 豈, 甲: 起}
+  - {type: variant, offset: 10769, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 10783, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 10915, length: 1, content: 揵, 甲: 犍}
+  - {type: variant, offset: 10928, length: 2, content: 言此, 甲: 此言}
+  - {type: variant, offset: 10944, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 11016, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 11067, length: 1, content: 真, 甲: 實}
+  - {type: variant, offset: 11076, length: 1, content: 揵, 甲: 犍}
+  - {type: variant, offset: 11128, length: 1, content: 所, 甲: 始}
+  - {type: variant, offset: 11175, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 11206, length: 0, content: 󱇮X26n0531_p0746b04X10n0252_p0204b16, 大: 𮊊}
+  - {type: variant, offset: 11217, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 11241, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 11250, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 11319, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 11385, length: 1, content: 請P177n1701_p0839a05L150n1617_p0357a15, 大: 情, 甲: 請}
+  - {type: variant, offset: 11428, length: 1, content: 種, 甲: 重}
+  - {type: variant, offset: 11436, length: 1, content: 其, 甲: 此}
+  - {type: variant, offset: 11466, length: 1, content: 含T16n0672_p0623a08, 大: 舍}
+  - {type: variant, offset: 11543, length: 1, content: 常, 甲: 嘗}
+  - {type: variant, offset: 11723, length: 2, content: 聖賢, 甲: 賢聖}
+  - {type: variant, offset: 11790, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 11857, length: 1, content: 自P177n1701_p0807a01L150n1617_p0326a07, 大: 二, 甲: 自}
+  - {type: variant, offset: 11886, length: 1, content: 大, 甲: 太}
+  - {type: variant, offset: 12060, length: 4, content: 法，依何事, 甲: 事依何法}
+  - {type: variant, offset: 12074, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 12080, length: 1, content: 惟, 甲: 唯}
+  - {type: variant, offset: 12151, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 12169, length: 1, content: 綱《嘉興藏》（日本東京大學綜合圖書館藏正編第224帙第6冊第103圖左欄第6行）, 大: 網}
+  - {type: variant, offset: 12251, length: 1, content: 隨, 甲: 逐}
+  - {type: variant, offset: 12255, length: 1, content: 得, 甲: 得也}
+  - {type: variant, offset: 12282, length: 1, content: 言, 甲: 至}
+  - {type: variant, offset: 12415, length: 1, content: 斷, 甲: 侵}
+  - {type: variant, offset: 12477, length: 1, content: 亡, 甲: 忘}
+  - {type: variant, offset: 12579, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 12659, length: 1, content: 者, 甲: ''}
+  - {type: variant, offset: 12908, length: 1, content: 墮, 甲: 隨}
+  - {type: variant, offset: 12983, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 13034, length: 1, content: 為, 甲: 謂}
+  - {type: variant, offset: 13040, length: 1, content: 已, 甲: 矣}
+  - {type: variant, offset: 13092, length: 1, content: 為, 甲: 之}
+  - {type: variant, offset: 13137, length: 1, content: 麆, 大: 󱈽, 甲: 觕}
+  - {type: variant, offset: 13221, length: 1, content: 夫, 甲: 謹𭢀}
+  - {type: variant, offset: 13321, length: 1, content: 麆, 大: 󱈽, 甲: 觕}
+  - {type: variant, offset: 13330, length: 1, content: 誡, 甲: 戒}
+  - {type: variant, offset: 13387, length: 1, content: 光, 甲: 光釋註頗同於增一}
+  - {type: variant, offset: 13403, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 13407, length: 1, content: 列, 甲: 分}
+  - {type: variant, offset: 13414, length: 1, content: 遮, 甲: 庶}
+  - {type: variant, offset: 13468, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 13476, length: 6, content: '臣僧如玘
+
+      謹識', 大: '臣僧如󰃗
+
+      謹識', ？: 第一卷第二卷羅婆那王勸請品，問答品，集一切法品，第三卷佛心品，盧迦耶伽陀品，涅槃品，第四卷法身品，無常品，現證品，如來常無常品，如來藏性品，五法門品，恒河沙品，剎那品，普化品，斷食肉品}
+  - {type: variant, offset: 13482, length: 7, content: 新刻楞伽經後題, 甲: ''}
+  - {type: variant, offset: 13559, length: 1, content: 玘, 大: 󰃗}
+  - {type: variant, offset: 13601, length: 1, content: 玘, 大: 󰃗}
+  - {type: variant, offset: 13615, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 13637, length: 1, content: 目P178n1701_p0087a10L150n1617_p0436a10, 大: 自, 甲: 目}
+  - {type: variant, offset: 13648, length: 1, content: 玘, 大: 󰃗}
+  - {type: variant, offset: 13654, length: 1, content: 集, 甲: 奪}
+  - {type: variant, offset: 13794, length: 2, content: 幻夢, 甲: 夢幻}
+  - {type: variant, offset: 13847, length: 10, content: 如幻夢下，次明生死、涅槃, 甲: 下明}
+  - {type: variant, offset: 13861, length: 1, content: 則, 甲: ''}
+  - {type: variant, offset: 13884, length: 1, content: 玘, 大: 󰃗}
+  - {type: variant, offset: 14135, length: 1, content: 誡, 甲: 戒}
+  - {type: variant, offset: 14147, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 14266, length: 1, content: 心, 甲: 心藏識可得故曰異}
+  - {type: variant, offset: 14270, length: 3, content: 入楞伽, 甲: 唐譯}
+  - {type: variant, offset: 14271, length: 5, content: 故曰異亦等, 甲: ''}
+  - {type: variant, offset: 14603, length: 1, content: 人, 甲: 入}
+  - {type: variant, offset: 14846, length: 1, content: 離P178n1701_p0090a02L150n1617_p0438a02, 大: 雖}
+  - {type: variant, offset: 15436, length: 3, content: 入楞伽, 甲: 唐譯}
+  body: []
+  back: []
+hash: sha256:9003697c48c7fb4a9e65edc23e6ef72d1f99e6ae7c8631e859604425873af323
