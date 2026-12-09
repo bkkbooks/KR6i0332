@@ -9,7 +9,7 @@ body:
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 楞伽阿跋多羅寶經註解卷第四下, id: KR6i0332_T_004b-juan-start, juan_n: 004b, jhead: 楞伽阿跋多羅寶經註解卷第四下}
   - {type: 'cbeta:juan-end', offset: 13161, content: 楞伽阿跋多羅寶經卷第四終四終, id: KR6i0332_T_004b-juan-end, juan_n: 004b, jhead: 楞伽阿跋多羅寶經卷第四終四終}
-  - {type: 序, offset: 13482, content: 新刻楞伽經後題, id: KR6i0332_T_004b-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 13482, content: 新刻楞伽經後題, id: KR6i0332_T_004b-mulu-1, level: '1', mulu_type: 序}
 metadata:
   title: 楞伽阿跋多羅寶經註解
   edition:
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T39/T39n1789.xml
     old_id: T39n1789
-hash: sha256:17a3b3c1afe0f6463e38047097179ba4a9dbb717f90de3079859af3d53bae4b6
+hash: sha256:d0a79ef2d160d7b9d923dbf9b7e05ab1af666dbdeb50dcaea1093e1cf770f006

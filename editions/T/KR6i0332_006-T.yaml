@@ -12,7 +12,7 @@ body:
       上', id: KR6i0332_T_003a-juan-start, juan_n: 003a, jhead: '楞伽阿跋多羅寶經註解卷第三
 
       上'}
-  - {type: 品, offset: 37, content: 第三, id: KR6i0332_T_003a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 37, content: 第三, id: KR6i0332_T_003a-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 12704, content: 楞伽阿跋多羅寶經註解卷第三上, id: KR6i0332_T_003a-juan-end, juan_n: 003a, jhead: 楞伽阿跋多羅寶經註解卷第三上}
 metadata:
   title: 楞伽阿跋多羅寶經註解
@@ -22,4 +22,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T39/T39n1789.xml
     old_id: T39n1789
-hash: sha256:1bf142d35460f2173c985a676012f0689cdc92a46a7ffeb14d0cf77f940d6845
+hash: sha256:0de047dc6b85c316091923ad7e98b058fcb68d1a5969ff1f802ac638313bda1d

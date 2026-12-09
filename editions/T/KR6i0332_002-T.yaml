@@ -12,7 +12,7 @@ body:
       上', id: KR6i0332_T_001a-juan-start, juan_n: 001a, jhead: '楞伽阿跋多羅寶經註解卷第一
 
       上'}
-  - {type: 品, offset: 451, content: 一切佛語心品, id: KR6i0332_T_001a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 451, content: 一切佛語心品, id: KR6i0332_T_001a-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 15450, content: 楞伽阿跋多羅寶經註解卷第一上, id: KR6i0332_T_001a-juan-end, juan_n: 001a, jhead: 楞伽阿跋多羅寶經註解卷第一上}
 metadata:
   title: 楞伽阿跋多羅寶經註解
@@ -22,4 +22,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T39/T39n1789.xml
     old_id: T39n1789
-hash: sha256:c0017b486405561ca2a8eb1f9153de6e335db07a47e30905f8ce4bd099baab52
+hash: sha256:33e2cd05550e201f130b9160099b9b2cfadfba95b5301075b2841c1c10af1047

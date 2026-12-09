@@ -12,7 +12,7 @@ body:
       上', id: KR6i0332_T_004a-juan-start, juan_n: 004a, jhead: '楞伽阿跋多羅寶經註解卷第四
 
       上'}
-  - {type: 品, offset: 37, content: 第四, id: KR6i0332_T_004a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 37, content: 第四, id: KR6i0332_T_004a-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 15016, content: 楞伽阿跋多羅寶經註解卷第四上, id: KR6i0332_T_004a-juan-end, juan_n: 004a, jhead: 楞伽阿跋多羅寶經註解卷第四上}
 metadata:
   title: 楞伽阿跋多羅寶經註解
@@ -22,4 +22,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T39/T39n1789.xml
     old_id: T39n1789
-hash: sha256:a151493751f7a3ce4b970ff710e5616638aea6429006aef62bcb75bcb23ad405
+hash: sha256:8201190a85eafd21cdb1ab38fca2737b568dde8f77da05e6485f28453485019b
